@@ -72,8 +72,8 @@
       "description": "A free career-fit quiz and planning tool for students in grades 6–12 and beyond.",
       "offers": [
         { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free — career-fit quiz + top 2 matches" },
-        { "@type": "Offer", "price": "19", "priceCurrency": "USD", "name": "Single Student — billed monthly" },
-        { "@type": "Offer", "price": "39", "priceCurrency": "USD", "name": "Family — up to 4 students, billed monthly" }
+        { "@type": "Offer", "price": "39", "priceCurrency": "USD", "name": "Single Student — introductory yearly price" },
+        { "@type": "Offer", "price": "59", "priceCurrency": "USD", "name": "Family — up to 4 students, introductory yearly price" }
       ]
     },
     {
@@ -1138,6 +1138,62 @@
   .res-tool:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--brand)}
   .res-tool b{display:block;font-family:var(--display);font-size:16px;color:var(--ink);margin-bottom:3px}
   .res-tool span{display:block;font-size:13.5px;color:var(--ink-soft);line-height:1.5}
+  /* ===== Work-Values quiz ===== */
+  .wv-wrap{max-width:620px;margin:0 auto}
+  .wv-bar{height:8px;background:var(--line);border-radius:5px;overflow:hidden;margin:0 0 18px}
+  .wv-bar span{display:block;height:100%;background:var(--accent);width:0;transition:.3s}
+  .wv-q{background:var(--card,#fff);border:1px solid var(--line);border-radius:14px;padding:28px 24px;box-shadow:var(--shadow-sm);text-align:center}
+  .wv-count{font-family:var(--mono);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);margin-bottom:12px}
+  .wv-prompt{font-family:var(--display);font-weight:800;font-size:21px;color:var(--ink);margin-bottom:22px}
+  .wv-opts{display:grid;gap:12px}
+  .wv-opt{display:block;width:100%;text-align:center;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:18px;font-size:17px;font-weight:700;color:var(--ink);cursor:pointer;transition:.15s}
+  .wv-opt:hover{border-color:var(--brand,#393f4d);transform:translateY(-1px)}
+  .wv-vs{font-family:var(--mono);font-size:12px;color:var(--ink-soft);margin:2px 0}
+  .wv-val{background:var(--card,#fff);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:20px 22px;margin-bottom:14px;box-shadow:var(--shadow-sm)}
+  .wv-val h3{font-size:21px;color:var(--brand-text,#393f4d);margin:0 0 6px}
+  .wv-val p{font-size:15.5px;color:var(--ink);line-height:1.55;margin:0 0 8px}
+  .wv-fields{font-size:14px;color:var(--ink-soft)}
+  .wv-fields b{color:var(--ink)}
+  .wv-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  /* ===== Journey progress ===== */
+  .journey{background:var(--card,#fff);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:30px 0 0;box-shadow:var(--shadow-sm)}
+  .journey h3{font-size:18px;color:var(--ink);margin:0 0 4px}
+  .journey .jsub{font-size:14px;color:var(--ink-soft);margin:0 0 14px}
+  .jbar{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:8px}
+  .jbar span{display:block;height:100%;background:var(--accent);width:0;transition:.4s}
+  .jpct{font-size:13px;color:var(--ink-soft);margin:0 0 14px;font-weight:600}
+  .jstep{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line);cursor:pointer;background:none;border-left:none;border-right:none;border-bottom:none;width:100%;text-align:left}
+  .jstep:first-of-type{border-top:none}
+  .jtick{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;color:#fff;font-weight:800}
+  .jstep.done .jtick{background:#2C6049;border-color:#2C6049}
+  .jlabel{font-size:15.5px;color:var(--ink);font-weight:600}
+  .jstep.done .jlabel{color:var(--ink-soft);text-decoration:line-through}
+  .jgo{margin-left:auto;font-size:13px;color:var(--brand-text,#393f4d);font-weight:800;white-space:nowrap}
+  .jstep.done .jgo{display:none}
+  .jdone-msg{text-align:center;font-weight:800;color:#2C6049;padding:8px 0 0}
+  /* ===== Takeaway one-pager ===== */
+  .takeaway-sheet{display:none;position:fixed;inset:0;z-index:85;background:#5b6470;overflow:auto}
+  .takeaway-sheet.on{display:block}
+  .tk{max-width:720px;margin:26px auto;background:#fff;border-radius:10px;padding:46px 50px}
+  .tk-brand{font-family:var(--mono);font-weight:800;letter-spacing:3px;font-size:12px;color:#B7791F}
+  .tk h1{font-size:34px;color:#1F2A44;margin:8px 0 2px}
+  .tk-sub{color:#667;font-size:13px;margin-bottom:22px}
+  .tk h2{font-size:19px;color:#1F2A44;margin:26px 0 12px;border-bottom:2px solid #eee;padding-bottom:6px}
+  .tk-match{border:1px solid #e6e8ec;border-radius:10px;padding:14px 16px;margin-bottom:12px}
+  .tk-name{font-weight:800;font-size:17px;color:#1F2A44}
+  .tk-pay{display:inline-block;background:#E8F0EC;color:#245445;font-weight:800;font-size:12px;padding:2px 9px;border-radius:999px;margin:4px 0 8px}
+  .tk-why{font-size:14px;color:#3a4150;margin-bottom:8px;line-height:1.5}
+  .tk-paths{font-size:13.5px;color:#4a5160;line-height:1.6}
+  .tk-note{background:#FBF4E4;border:1px solid #EBD9A8;border-radius:10px;padding:12px 16px;font-size:13.5px;color:#6b5412}
+  .tk-steps{margin:0;padding-left:20px}
+  .tk-steps li{margin:9px 0;font-size:14.5px;color:#2b3242;line-height:1.5}
+  .tk-foot{margin-top:28px;border-top:1px solid #eee;padding-top:14px;text-align:center;color:#8A909C;font-size:12px}
+  @media print{
+    body.printing-take > *:not(.takeaway-sheet){display:none !important}
+    body.printing-take .takeaway-sheet{position:static !important;background:#fff !important;overflow:visible}
+    body.printing-take .takeaway-sheet .report-tools{display:none !important}
+    .tk-match{break-inside:avoid}
+  }
 </style>
 </head>
 <body>
@@ -1179,11 +1235,12 @@
      <button class="tab lockable" data-go="roadmap"><span class="tl">Roadmap</span> <span class="lockmini">Full</span></button>
      <button class="tab lockable" data-go="classplan"><span class="tl">Class &amp; Activity Plan</span> <span class="lockmini">Full</span></button>
    </nav>
-   <div class="side-section">Tools</div>
-   <nav class="tabs" aria-label="Tools">
-     <button class="tab lockable" data-go="compare"><span class="ti"></span> <span class="tl">Compare Careers</span> <span class="lockmini">Full</span></button>
-     <button class="tab lockable" data-go="afford"><span class="ti"></span> <span class="tl">Cost Calculator</span> <span class="lockmini">Full</span></button>
-     <button class="tab lockable" data-go="nearby"><span class="ti"></span> <span class="tl">Programs Near You</span> <span class="lockmini">Full</span></button>
+   <div class="side-section">Free tools</div>
+   <nav class="tabs" aria-label="Free tools">
+     <button class="tab" data-go="compare"><span class="ti"></span> <span class="tl">Compare Careers</span></button>
+     <button class="tab" data-go="afford"><span class="ti"></span> <span class="tl">Cost Calculator</span></button>
+     <button class="tab" data-go="nearby"><span class="ti"></span> <span class="tl">Programs Near You</span></button>
+     <button class="tab" data-go="values"><span class="ti"></span> <span class="tl">Work-Values Quiz</span></button>
      <button class="tab" data-go="foradults"><span class="ti"></span> <span class="tl">For Parents &amp; Teachers</span></button>
    </nav>
    <div class="side-foot">
@@ -1203,7 +1260,7 @@
 
  <!-- ===================== COVER ===================== -->
  <section class="screen on cover" id="cover">
-   <div class="promo-bar" data-go="pricing">🎒 <b>50% off your first month</b> — use code <b>SKYRA</b> at checkout. <span class="promo-cta">See plans →</span></div>
+   <div class="promo-bar" data-go="pricing">🎉 <b>Introductory pricing</b> — Single $39/yr · Family $59/yr. Limited time. <span class="promo-cta">See plans →</span></div>
    <div class="kicker">A field guide to your next move · grades 6–12 &amp; post-high-school</div>
    <h1>Find what fits <em>you</em>.</h1>
    <p class="lede">In middle school, high school, or just finished? You have big choices coming — classes, college, trade school, your first job. You don't need it all planned out yet. Take the free quiz to meet your <strong>top 2 career matches</strong>. Then unlock the full career library, 75 real programs, and a plan you can follow.</p>
@@ -1326,8 +1383,9 @@
    <div class="match-upsell" id="matchUpsell"></div>
    <div class="major-match" id="majorMatch"></div>
    <div class="report-cta" id="reportCta"></div>
+   <div class="journey" id="journey"></div>
    <div class="res-tools">
-     <div class="section-label">Go deeper with Full Access</div>
+     <div class="section-label">Free tools to go deeper</div>
      <div class="res-tools-row">
        <button class="res-tool" data-go="compare"><b>Compare careers</b><span>Put two matches side by side.</span></button>
        <button class="res-tool" data-go="afford"><b>Cost calculator</b><span>College vs. trade — see the real numbers.</span></button>
@@ -1336,8 +1394,25 @@
    </div>
    <div class="retake">
      <button class="btn ghost" id="retake">Retake the quiz</button>
+     <button class="btn ghost" id="takeBtn">📄 One-page takeaway</button>
+     <button class="btn ghost" id="emailPlanBtn">Email me my plan</button>
      <button class="btn" data-go="explore">Browse the library </button>
    </div>
+   </div>
+ </section>
+
+
+ <!-- ===================== WORK-VALUES QUIZ ===================== -->
+ <section class="screen" id="values">
+   <div class="res-hero">
+     <div class="kicker">Free 2-minute quiz</div>
+     <h2>What do you want from work?</h2>
+     <p class="lede">Eight quick taps reveal what matters most to you in a career — then we point you toward paths that fit.</p>
+   </div>
+   <div class="wv-wrap">
+     <div class="wv-bar"><span id="wvBar"></span></div>
+     <div class="wv-q" id="wvQ"></div>
+     <div class="wv-result" id="wvResult" hidden></div>
    </div>
  </section>
 
@@ -1414,8 +1489,8 @@
      <p class="lede">Start free and look around. Upgrade when you want the full library, all the guides, and a real plan to follow. Pick how you want to pay.</p>
    </div>
    <div class="billing-wrap">
-   <div class="billing-once">Billed monthly · applicable sales tax added at checkout · cancel anytime</div>
-   <div class="code-banner" id="codeBanner">🎒 Enter code <b>SKYRA</b> at checkout for <b>50% off your first month.</b></div>
+   <div class="billing-once">Introductory price · billed yearly · applicable sales tax added at checkout · cancel anytime</div>
+   <div class="code-banner" id="codeBanner">🎉 <b>Introductory price</b> — lock in Single $39/yr or Family $59/yr while it lasts.</div>
    <div class="code-note" id="codeNote">Have a partner or referral code? Enter it at checkout too.</div>
    <div class="offer-countdown" id="offerCountdown" hidden></div>
    </div>
@@ -1605,11 +1680,8 @@
 
  <!-- ===================== COMPARE CAREERS ===================== -->
  <section class="screen" id="compare">
-   <div class="gate" data-gate="compare" data-rank="2">
-   <div class="gate-lock" id="lock-compare"></div>
-   <div class="gate-content">
    <div class="res-hero">
-     <div class="kicker">Full Access tool</div>
+     <div class="kicker">Free tool</div>
      <h2>Compare two careers</h2>
      <p class="lede">Pick any two careers and see them side by side — pay, school, a day in the life, and the good and hard parts. A quick way to narrow things down.</p>
    </div>
@@ -1619,16 +1691,12 @@
      <select class="cmp-sel" id="cmpB" aria-label="Second career"></select>
    </div>
    <div class="cmp-table" id="cmpTable"></div>
-   </div></div>
  </section>
 
  <!-- ===================== COST CALCULATOR ===================== -->
  <section class="screen" id="afford">
-   <div class="gate" data-gate="afford" data-rank="2">
-   <div class="gate-lock" id="lock-afford"></div>
-   <div class="gate-content">
    <div class="res-hero">
-     <div class="kicker">Full Access tool</div>
+     <div class="kicker">Free tool</div>
      <h2>Can I afford this path?</h2>
      <p class="lede">A quick, honest look at two roads: a 4-year college and a trade or apprenticeship. Change the numbers to match your plan and see where you'd stand after a few years.</p>
    </div>
@@ -1647,16 +1715,12 @@
      </div>
    </div>
    <div class="aff-result" id="affResult"></div>
-   </div></div>
  </section>
 
  <!-- ===================== PROGRAMS NEAR YOU ===================== -->
  <section class="screen" id="nearby">
-   <div class="gate" data-gate="nearby" data-rank="2">
-   <div class="gate-lock" id="lock-nearby"></div>
-   <div class="gate-content">
    <div class="res-hero">
-     <div class="kicker">Full Access tool</div>
+     <div class="kicker">Free tool</div>
      <h2>Find programs near you</h2>
      <p class="lede">Type your ZIP code to jump straight into trusted, official finders for colleges, trade programs, apprenticeships, and camps close to home.</p>
    </div>
@@ -1666,7 +1730,6 @@
    </div>
    <div class="zip-links" id="zipLinks"><p class="zip-hint">Enter a 5-digit ZIP code to see nearby options.</p></div>
    <p class="aff-fine">Links open official government and nonprofit search tools in a new tab. Skyra doesn't save your ZIP code.</p>
-   </div></div>
  </section>
 
  <!-- ===================== FOR PARENTS & TEACHERS ===================== -->
@@ -1787,7 +1850,7 @@
        <p>You must be 18+ and the parent, guardian, or educator of any student who uses your account. You're
          responsible for activity under your account and for the students you add.</p>
        <h4>Payment &amp; refunds</h4>
-       <p>Paid plans are subscriptions billed monthly, as described on the pricing page. You can
+       <p>Paid plans are subscriptions billed yearly at an introductory price, as described on the pricing page. You can
          cancel anytime to stop future renewals. If you're not satisfied, email
          privacyskyraroadmap@gmail.com within 14 days of a charge for a full refund. Payments are handled by our third-party payment processor; we do not store your card details.</p>
        <h4>Acceptable use</h4>
@@ -1886,12 +1949,36 @@
    <div class="rt-left"> Your Career Report — ready to save</div>
    <div class="rt-right">
      <button class="rt-btn ghost" id="reportClose">Close</button>
+     <button class="rt-btn ghost" id="reportEmail">Email me my plan</button>
      <button class="rt-btn" id="reportPrint">Print / Save as PDF</button>
    </div>
  </div>
  <div class="report-sheet" id="reportSheet"></div>
 </div>
 
+<!-- ===================== ONE-PAGE TAKEAWAY ===================== -->
+<div class="takeaway-sheet" id="takeawaySheet" role="dialog" aria-modal="true" aria-label="One-page takeaway">
+ <div class="report-tools">
+   <div class="rt-left">Your one-page takeaway</div>
+   <div class="rt-right">
+     <button class="rt-btn ghost" id="takeClose">Close</button>
+     <button class="rt-btn" id="takePrint">Print / Save as PDF</button>
+   </div>
+ </div>
+ <div class="report-sheet" id="takeBody" style="background:transparent;box-shadow:none;padding:0"></div>
+</div>
+
+<!-- ===================== EMAIL MY PLAN ===================== -->
+<div class="email-modal" id="emailModal" hidden>
+  <div class="email-card" role="dialog" aria-modal="true" aria-labelledby="emTitle">
+    <button class="em-x" id="emClose" aria-label="Close">&times;</button>
+    <h2 id="emTitle">Email me my plan</h2>
+    <p>We'll send your top career matches and your next steps to your inbox. One email — no spam.</p>
+    <input id="emailInput" type="email" autocomplete="email" placeholder="you@example.com" aria-label="Email address">
+    <button class="btn" id="emailSend">Send my plan</button>
+    <p class="em-note" id="emNote"></p>
+  </div>
+</div>
 
 
 <script>
@@ -1981,10 +2068,10 @@ const PLANS=[
     price:0, profiles:1,
     features:["The career-fit quiz","Your top 2 career matches"]},
   {id:"single",name:"Single Student",tagline:"The whole course for one student.",cta:"Unlock for one student",
-   price:19, profiles:1, available:true,
+   price:39, profiles:1, available:true,
     features:["Everything in Free","All 5 career matches","The full career library to browse","75+ real summer camps, filterable","The four-collar deep dive","College major → career maps","High-school year-by-year roadmap","Printable career report","Personalized class &amp; activity plan","One student profile"]},
   {id:"family",name:"Family",tagline:"Up to four students on one plan.",popular:true,cta:"Unlock for the family",
-    price:39, profiles:4, available:true,
+    price:59, profiles:4, available:true,
     features:["Everything in Single Student","Up to <strong>4 student profiles</strong>","Each student gets their own quiz, matches &amp; roadmap","Ideal for siblings — or a counselor's small group"]},
 ];
 
@@ -2987,7 +3074,9 @@ scrim.onclick=closeDrawer;
 
 function show(id){
   document.body.dataset.screen=id;
-  if(id==='results') updateResultsScreen();
+  try{ var _sn=Store.get(pkey("seen"))||{}; if(!_sn[id]){ _sn[id]=true; Store.set(pkey("seen"),_sn);} }catch(e){}
+  if(id==='results'){ updateResultsScreen(); if(window.renderJourney) window.renderJourney(); }
+  if(id==='values' && window.wvEnsure) window.wvEnsure();
   if(id==='classplan') updateClassPlan();
   if(id==='compare' && window.__onShowCompare) window.__onShowCompare();
   screens.forEach(s=>s.classList.toggle('on', s.id===id));
@@ -3043,7 +3132,7 @@ back.onclick=()=>{ if(qi>0){ qi--; renderQuestion(); } };
 ============================================================ */
 function scoreVector(){
   const v={R:0,I:0,A:0,S:0,E:0,C:0};
-  responses.forEach(r=>{ if(r && r.t!==undefined) v[r.t]+=r.v; });
+  responses.forEach(r=>{ if(r) v[r.t]+=r.v; });
   return v;
 }
 function styleVector(){
@@ -3458,8 +3547,8 @@ function renderPlans(){
     el.className='plan'+(p.popular?' featured':'')+(enrolledPlan===p.id?' current':'');
     const isCurrent=enrolledPlan===p.id;
     const paid=price!==0;
-    const priceHTML = `<span class="amt">${money(price)}</span>${paid?'<span class="per"> / month</span>':''}`;
-    const billHTML = paid ? 'billed monthly · cancel anytime' : 'free forever';
+    const priceHTML = `<span class="amt">${money(price)}</span>${paid?'<span class="per"> / year</span>':''}`;
+    const billHTML = paid ? '<b>Introductory price</b> · billed yearly · cancel anytime' : 'free forever';
     const buyable = !paid || p.available !== false;   // paid plans need a checkout link
     const hasPaid = PLAN_RANK[enrolledPlan] >= 2;      // user already has a paid subscription
     let cta;
@@ -3521,10 +3610,7 @@ function updateGates(){
     camps:'The directory of 75+ real career summer camps unlocks with <strong>Full Access</strong>.',
     roadmap:'The year-by-year high-school roadmap unlocks with <strong>Full Access</strong>.',
     classplan:'Your personalized class &amp; activity plan unlocks with <strong>Full Access</strong>.',
-    certs:'College &amp; certificate career paths unlock with <strong>Full Access</strong>.',
-    compare:'The side-by-side career comparison tool unlocks with <strong>Full Access</strong>.',
-    afford:'The college-vs-trade cost calculator unlocks with <strong>Full Access</strong>.',
-    nearby:'The find-programs-near-you tool unlocks with <strong>Full Access</strong>.'
+    certs:'College &amp; certificate career paths unlock with <strong>Full Access</strong>.'
   };
   document.querySelectorAll('.gate').forEach(g=>{
     const need=parseInt(g.dataset.rank,10);
@@ -3540,7 +3626,7 @@ function updateGates(){
     }
   });
   // tabs: show/hide lock icon per required tier
-  const needByTab={explore:2, collars:2, camps:2, college:2, roadmap:2, classplan:2, certs:2, compare:2, afford:2, nearby:2};
+  const needByTab={explore:2, collars:2, camps:2, college:2, roadmap:2, classplan:2, certs:2};
   document.querySelectorAll('.tab.lockable').forEach(t=>{
     const need=needByTab[t.dataset.go] ?? 1;
     t.classList.toggle('unlocked', rankOf()>=need);
@@ -3689,7 +3775,7 @@ const reportOverlay=document.getElementById('reportOverlay');
 function updateReportCta(){
   const cta=document.getElementById('reportCta');
   if(!lastResults){ cta.innerHTML=''; return; }
-  const isPro = rankOf()>=2;
+  const isPro = enrolledPlan==='pro';
   cta.innerHTML = isPro ? `
    <div class="report-card">
      <div class="ricon"></div>
@@ -3721,7 +3807,7 @@ function buildReport(){
   const name=(document.getElementById('rNameInput')?.value||'').trim() || 'Skyra Roadmap Student';
 
   // profile bars (all six, sorted high to low)
-  const order=Object.keys(r.vector).filter(c=>TYPES[c]).sort((a,b)=>r.vector[b]-r.vector[a]);
+  const order=Object.keys(r.vector).sort((a,b)=>r.vector[b]-r.vector[a]);
   const styleKeys=Object.keys(r.style||{}).filter(k=>r.style[k]>=2).sort((a,b)=>r.style[b]-r.style[a]);
   const styleLine = styleKeys.length
     ? `<p class="rep-style"><strong>Work style:</strong> prefers work that is `+
@@ -3807,7 +3893,7 @@ function buildReport(){
 }
 
 function openReport(){
-  if(rankOf()<2){ show('pricing'); return; }
+  if(enrolledPlan!=='pro'){ show('pricing'); return; }
   buildReport();
   reportOverlay.classList.add('on');
   document.body.classList.add('report-open');
@@ -4499,9 +4585,179 @@ document.querySelectorAll('[data-go="legal"]').forEach(el=> el.onclick=()=>show(
   if(zipGo) zipGo.onclick=buildNearby;
   if(zipIn) zipIn.addEventListener('keydown',function(e){ if(e.key==='Enter') buildNearby(); });
 
+  /* ---------- Email my plan ---------- */
+  var emModal=document.getElementById('emailModal');
+  function openEmail(){ if(!emModal) return; emModal.hidden=false; var i=document.getElementById('emailInput'); if(i){i.value='';i.focus();} var nte=document.getElementById('emNote'); if(nte){nte.textContent='';nte.className='em-note';} }
+  function closeEmail(){ if(emModal) emModal.hidden=true; }
+  function payload(){
+    var ms=(typeof lastResults!=='undefined' && lastResults && lastResults.top5?lastResults.top5:[]).slice(0,5).map(function(r){
+      return {n:r.c.n,pay:r.c.pay,major:r.c.major,alt:r.c.alt,now:r.c.now}; });
+    return { email:(document.getElementById('emailInput').value||'').trim(), audience:(typeof audience==='function'?audience():'student'), matches:ms };
+  }
+  function mailtoFallback(p){
+    var lines=['My Skyra Roadmap career matches:',''];
+    p.matches.forEach(function(m,i){ lines.push((i+1)+'. '+m.n+' — '+m.pay); lines.push('   College way: '+m.major); lines.push('   No-degree way: '+m.alt); lines.push('   Do now: '+m.now); lines.push(''); });
+    lines.push('From Skyra Roadmap — https://skyraroadmap.com');
+    window.location.href='mailto:'+encodeURIComponent(p.email)+'?subject='+encodeURIComponent('My Skyra Roadmap career plan')+'&body='+encodeURIComponent(lines.join('\n'));
+  }
+  async function sendPlan(){
+    var note=document.getElementById('emNote'); var p=payload();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(p.email)){ note.textContent='Please enter a valid email address.'; note.className='em-note err'; return; }
+    if(!p.matches.length){ note.textContent='Take the quiz first so there is a plan to send.'; note.className='em-note err'; return; }
+    note.textContent='Sending…'; note.className='em-note';
+    try{
+      var r=await fetch('/api/send-plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});
+      var j={}; try{ j=await r.json(); }catch(e){}
+      if(r.ok && j && j.ok){ note.textContent='Sent! Check your inbox (and spam, just in case).'; note.className='em-note ok'; return; }
+      mailtoFallback(p); note.textContent='Opening your email app so you can send it to yourself…'; note.className='em-note';
+    }catch(e){ mailtoFallback(p); note.textContent='Opening your email app so you can send it to yourself…'; note.className='em-note'; }
+  }
+  var emBtn=document.getElementById('emailPlanBtn'); if(emBtn) emBtn.onclick=openEmail;
+  var reBtn=document.getElementById('reportEmail'); if(reBtn) reBtn.onclick=openEmail;
+  var emClose=document.getElementById('emClose'); if(emClose) emClose.onclick=closeEmail;
+  var emSend=document.getElementById('emailSend'); if(emSend) emSend.onclick=sendPlan;
+  if(emModal) emModal.addEventListener('click',function(e){ if(e.target===emModal) closeEmail(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && emModal && !emModal.hidden) closeEmail(); });
+
 
   /* init compare */
   fillCompare();
+})();
+
+/* ============================================================
+   WORK-VALUES QUIZ · JOURNEY PROGRESS · ONE-PAGE TAKEAWAY
+============================================================ */
+(function(){
+  function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  /* ---------- Work-Values quiz ---------- */
+  var WV={
+    impact:{name:'Impact',desc:'You want work that helps people and makes a real difference.',fields:'Healthcare, teaching, counseling, social work, nonprofits'},
+    independence:{name:'Independence',desc:'You want freedom, flexibility, and room to do things your own way.',fields:'Entrepreneurship, freelancing, self-employed trades, creative work, tech'},
+    stability:{name:'Stability',desc:'You want security, steady pay, and a clear, dependable path.',fields:'Nursing, skilled trades, government, accounting, logistics'},
+    creativity:{name:'Creativity',desc:'You want to design, build, and make new things.',fields:'Design, media & film, architecture, marketing, culinary'},
+    earnings:{name:'Earning Power',desc:"You're driven by strong income and room to grow.",fields:'Tech, finance, sales, specialized trades, healthcare specialties'},
+    leadership:{name:'Leadership',desc:'You like to lead, decide, and run the show.',fields:'Management, business, entrepreneurship, military, operations'}
+  };
+  var WVQ=[
+    [['impact','Helping people directly'],['earnings','Earning a high income']],
+    [['independence','Freedom to do it my way'],['stability','Security & a steady paycheck']],
+    [['creativity','Creating & building things'],['leadership','Leading & making decisions']],
+    [['stability','A steady, predictable routine'],['independence','Variety & new challenges']],
+    [['impact','Making a difference'],['independence','Being my own boss']],
+    [['earnings','A high salary'],['creativity','Creative freedom']],
+    [['leadership','Being in charge'],['impact','Helping behind the scenes']],
+    [['creativity','Building something new'],['stability','Long-term security']]
+  ];
+  var wvI=0, wvScore=null;
+  var qEl=function(){return document.getElementById('wvQ');};
+  var rEl=function(){return document.getElementById('wvResult');};
+  function wvStart(){
+    wvI=0; wvScore={impact:0,independence:0,stability:0,creativity:0,earnings:0,leadership:0};
+    if(rEl()){rEl().hidden=true;} if(qEl()){qEl().style.display='';}
+    wvRenderQ();
+  }
+  function wvRenderQ(){
+    var q=qEl(); if(!q) return;
+    var bar=document.getElementById('wvBar'); if(bar) bar.style.width=(wvI/WVQ.length*100)+'%';
+    var pair=WVQ[wvI];
+    q.innerHTML='<div class="wv-count">Question '+(wvI+1)+' of '+WVQ.length+'</div>'
+      +'<div class="wv-prompt">Which matters more to you?</div>'
+      +'<div class="wv-opts">'
+      +'<button class="wv-opt" data-v="'+pair[0][0]+'">'+esc(pair[0][1])+'</button>'
+      +'<div class="wv-vs">— or —</div>'
+      +'<button class="wv-opt" data-v="'+pair[1][0]+'">'+esc(pair[1][1])+'</button>'
+      +'</div>';
+    q.querySelectorAll('.wv-opt').forEach(function(b){ b.onclick=function(){ wvPick(b.getAttribute('data-v')); }; });
+  }
+  function wvPick(v){ wvScore[v]=(wvScore[v]||0)+1; wvI++; if(wvI>=WVQ.length){ wvFinish(); } else { wvRenderQ(); } }
+  function wvFinish(){
+    try{ Store.set(pkey("wvalues"),{scores:wvScore,ts:Date.now()}); }catch(e){}
+    wvShowResult(wvScore);
+    if(window.renderJourney) window.renderJourney();
+  }
+  function wvTop(scores){
+    return Object.keys(scores).sort(function(a,b){return scores[b]-scores[a];}).slice(0,2);
+  }
+  function wvShowResult(scores){
+    var q=qEl(), r=rEl(); if(!r) return;
+    if(q) q.style.display='none';
+    var bar=document.getElementById('wvBar'); if(bar) bar.style.width='100%';
+    var top=wvTop(scores);
+    var html='<div class="wv-count" style="text-align:center">Your top work values</div>';
+    top.forEach(function(k){ var v=WV[k]; html+='<div class="wv-val"><h3>'+esc(v.name)+'</h3><p>'+esc(v.desc)+'</p><div class="wv-fields"><b>Careers that tend to fit:</b> '+esc(v.fields)+'</div></div>'; });
+    html+='<div class="wv-cta"><button class="btn" data-go="quiz">Take the full career quiz</button>'
+       +'<button class="btn ghost" id="wvRetake">Retake</button>'
+       +'<button class="btn ghost" data-go="pricing">See plans</button></div>';
+    r.innerHTML=html; r.hidden=false;
+    var rt=document.getElementById('wvRetake'); if(rt) rt.onclick=wvStart;
+  }
+  window.wvEnsure=function(){
+    var saved=null; try{ saved=Store.get(pkey("wvalues")); }catch(e){}
+    if(saved && saved.scores){ wvShowResult(saved.scores); } else { wvStart(); }
+  };
+
+  /* ---------- Journey progress ---------- */
+  function has(k){ try{ var x=Store.get(pkey(k)); return x; }catch(e){ return null; } }
+  window.renderJourney=function(){
+    var el=document.getElementById('journey'); if(!el) return;
+    var seen={}; try{ seen=Store.get(pkey("seen"))||{}; }catch(e){}
+    var results=!!has("results");
+    var wv=!!has("wvalues");
+    var fav=((has("favcamps")||[]).length>0);
+    var road=has("roadmap"); var roadStarted=!!(road && road.checks && Object.keys(road.checks).some(function(k){return road.checks[k];}));
+    var steps=[
+      {done:results, label:"Take the career quiz", go:"quiz"},
+      {done:wv, label:"Try the Work-Values quiz", go:"values"},
+      {done:(fav||!!seen.explore), label:"Explore the career library", go:"explore"},
+      {done:!!seen.compare, label:"Compare two careers", go:"compare"},
+      {done:(roadStarted||!!seen.roadmap), label:"Start your grade-by-grade roadmap", go:"roadmap"}
+    ];
+    var done=steps.filter(function(s){return s.done;}).length;
+    var pct=Math.round(done/steps.length*100);
+    var html='<h3>Your Skyra journey</h3><div class="jsub">A few steps to get the most out of your results.</div>'
+      +'<div class="jbar"><span style="width:'+pct+'%"></span></div><div class="jpct">'+done+' of '+steps.length+' done · '+pct+'%</div>';
+    steps.forEach(function(s){
+      html+='<button class="jstep'+(s.done?' done':'')+'" data-go="'+s.go+'"><span class="jtick">'+(s.done?'✓':'')+'</span><span class="jlabel">'+esc(s.label)+'</span><span class="jgo">Do this →</span></button>';
+    });
+    if(done===steps.length) html+='<div class="jdone-msg">\U0001F389 You’ve explored it all — nice work!</div>';
+    el.innerHTML=html;
+  };
+
+  /* ---------- One-page takeaway ---------- */
+  function takeHTML(){
+    if(typeof lastResults==='undefined' || !lastResults || !lastResults.top5) return '<div class="tk"><p>Take the quiz first to see your takeaways.</p></div>';
+    var paid=(typeof rankOf==='function' && rankOf()>=2);
+    var n=paid?Math.min(5,lastResults.top5.length):Math.min(2,lastResults.top5.length);
+    var d=new Date().toLocaleDateString(undefined,{year:'numeric',month:'long',day:'numeric'});
+    var top=lastResults.top5[0].c.n;
+    var html='<div class="tk"><div class="tk-brand">SKYRA ROADMAP</div><h1>Your Takeaways</h1>'
+      +'<div class="tk-sub">Career-fit summary · '+esc(d)+'</div>'
+      +'<h2>Your top '+(n>1?('matches'):'match')+'</h2>';
+    for(var i=0;i<n;i++){
+      var c=lastResults.top5[i].c;
+      var why=c.blurb||('A strong fit for how you answered.');
+      html+='<div class="tk-match"><div class="tk-name">'+(i+1)+'. '+esc(c.n)+'</div>'
+        +(c.pay?'<div class="tk-pay">'+esc(c.pay)+'</div>':'')
+        +'<div class="tk-why">'+esc(why)+'</div>'
+        +'<div class="tk-paths"><b>College way:</b> '+esc(c.major||'—')+'<br><b>No-degree way:</b> '+esc(c.alt||'—')+'</div></div>';
+    }
+    if(!paid){ html+='<div class="tk-note">This is your free preview (top 2 matches). Unlock all '+lastResults.top5.length+' matches, your full printable report, and your grade-by-grade plan with Full Access.</div>'; }
+    html+='<h2>Your 3 next steps</h2><ol class="tk-steps">'
+      +'<li><b>Explore your top match.</b> Look up “'+esc(top)+' programs near you” and read what the day-to-day is really like.</li>'
+      +'<li><b>Try one real thing this month.</b> A class, a club, a job shadow, or a 15-minute chat with someone in the field.</li>'
+      +'<li><b>Compare the paths.</b> See what college vs. a no-degree route would cost and how long each takes before you commit.</li>'
+      +'</ol>'
+      +'<div class="tk-foot">skyraroadmap.com · free career-fit quiz for grades 6–12 &amp; beyond</div></div>';
+    return html;
+  }
+  function openTake(){ var b=document.getElementById('takeBody'); var o=document.getElementById('takeawaySheet'); if(!o) return; b.innerHTML=takeHTML(); o.classList.add('on'); }
+  function closeTake(){ var o=document.getElementById('takeawaySheet'); if(o) o.classList.remove('on'); }
+  var tb=document.getElementById('takeBtn'); if(tb) tb.onclick=openTake;
+  var tc=document.getElementById('takeClose'); if(tc) tc.onclick=closeTake;
+  var tp=document.getElementById('takePrint'); if(tp) tp.onclick=function(){ document.body.classList.add('printing-take'); window.print(); setTimeout(function(){ document.body.classList.remove('printing-take'); },500); };
+  var tov=document.getElementById('takeawaySheet'); if(tov) tov.addEventListener('click',function(e){ if(e.target===tov) closeTake(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ closeTake(); } });
 })();
 </script>
 </body>
